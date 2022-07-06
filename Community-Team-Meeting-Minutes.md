@@ -1,3 +1,14 @@
+# 2022, June 24
+
+## Minutes
+
+- We need to add contributors to Data Umbrella/PyMC sprint site
+- It may be helpful to create project board for various PyMC events/activities
+  - trello? asana? github project? admin repo?
+  - content: office hours process, video timestamps, other PyMC events
+  - There is tension between private (office hours how-to includes PyMC account info) and public access (e.g., github)
+  - https://medevel.com/15-best-free-and-open-source-trello-alternatives-for-busnisses-in-2021/
+
 # 2022, April 29
 
 ## Todos from last time
