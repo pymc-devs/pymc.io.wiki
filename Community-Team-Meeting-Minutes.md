@@ -1,3 +1,28 @@
+# 2022, July 29
+
+## Agenda
+
+- PyMCon
+
+## Minutes
+
+- Still targeting a September-ish "roll out" for the CFP
+- Submission form: agreed to use google forms→google sheets
+- Review process: blinding is a bit of a logistic headache, 
+- Blinding/not may interact with the evaluation/assigning of mentors pipeline
+    - who are reviewers?
+    - how many?
+    - are they evaluating above threshold/not or something more continuous?
+    - how do mentors get assigned to submissions?
+    - are mentors blinded to the submissions they are assigned or do they select based on familiarity/expertise?
+    - states of submissions: no, yes now, maybe later
+    - add to submission: if you are not selected for the current cycle, would you like to be considered for a future cycle?
+- assign pool of N mentors to top N submissions - everything can stay blinded up through this step
+- so reviews/evaluations need to be reasonably continuous
+- does every reviewer review every submission?  we need at least decent coverage and “workload” per reviewer may depend on # of submissions/reviewers
+
+
+
 # 2022, June 24
 
 ## Minutes
