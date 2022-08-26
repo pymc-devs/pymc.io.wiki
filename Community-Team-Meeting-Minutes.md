@@ -1,3 +1,47 @@
+# 2022, August 26
+
+## PyMCon
+- Christian will submit a PR on the CFP, the review of which can help to polish off:
+  - The Review Process
+  - How to submit FAQ
+  - What to avoid
+  - What if my proposal is not accepted?
+
+- Make sure the submission form includes a question: "if your submission is not accepted this quarter would you want to be considered for the following quarter?"
+- We plan to push for submissions every time we have a PyMCon event (when we have relevant people's attention)
+- The timelines of reviewing, submissions, and the events themselves will all be synced so that we only have a single timeline rather than 3+.
+
+- Ravin will submit a PR regarding permissions, governance document, etc.
+
+- Marketing
+  - Materials, style guide, logos looking good
+  - some ongoing discussion about accessibility of color scheme
+
+- Website is up and looking great
+  - need to figure integrate style guide, etc.
+
+- Communication channels needed on website:
+  - CFP
+  - COC violation reporting mechanism
+  - General contact (open questions about how this would work)
+
+- Put together an example library of common submission types and the activities (and timing) needed for each:
+  - "Traditional talk/presentation"
+    - speaker records video
+    - video posted to pymc_devs youtube channel
+    - link to video posted on discourse
+    - questions posted to discourse thread are compiled for some period of time (e.g., the week after the video is posted)
+    - speaker records "Q&A" session in which he/she answers the compiled questions
+    - speaker does live/synchronous post-talk Q&A session on discord
+    - etc.
+
+## Other (non-PyMCon) Community Business
+
+- Reshama asked about getting volunteers for the PyMC OS Study Group
+- Now that the Data Umbrella Summer Sprint is done, need to schedule PyMC office hours
+- Get Tomi to schedule bambi-specific office hours
+
+
 # 2022, July 29
 
 ## Agenda
