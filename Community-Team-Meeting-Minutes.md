@@ -17,6 +17,7 @@
     - NumFOCUS will scale up on events like PyData.
 
 - Christian gives an overview of PyMC open source work sessions that occurred summer 2022 (and gave rise to the PyMC study group)
+- Details here: [Data Umbrella PyMC 2022 Open Source Report](https://blog.dataumbrella.org/data-umbrella-pymc-2022-report)
 
 - Discussion of events that can increase exposure of PyMC out in the community.
     - Events like PyData (NYC and Global)
