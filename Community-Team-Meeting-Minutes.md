@@ -1,3 +1,58 @@
+# September 30, 2022
+
+## Agenda
+
+- PyMCon
+- Office hours
+- NumFocus summit
+
+
+## Minutes
+
+- Next office hours will Oct 14, 2022
+- Tomi agreed to do a bambi-focused session of office hours approx. 2 weeks later
+- Highlights from NumFOCUS Summit by Ravin
+    - Community was a big topic during the summit.
+    - PyMC working sessions was a model of reference.
+    - NumFOCUS will scale up on events like PyData.
+
+- Christian gives an overview of PyMC open source work sessions that occurred summer 2022 (and gave rise to the PyMC study group)
+
+- Discussion of events that can increase exposure of PyMC out in the community.
+    - Events like PyData (NYC and Global)
+    - Host sprints at these events.
+    - PyData NYC ([pydata.org/nyc2022](pydata.org/nyc2022)) is Nov 9-11, 2022.
+    - PyData Global ([pydata.org/global2022](pydata.org/global2022)) is Dec 1-3, 2022.
+    - Ravin suggested a lightning talk to review PyMC v4, aesara, GSoC, and the PyMCon Web Series
+    - Have a PyMC mini sprint, office hours, or Q&A session?
+
+
+- Web series
+    - TO DO
+        - Deploy the website on a new repo, it has enough information and can be deployed.
+        - Get Netlify working in the public repo.
+        - Get docker running.
+        - Open issues on how to make the CFP better.
+    - Concerns
+        - Is the website fully functional?
+    - Proposed timeline
+        - Get the website working in a week.
+        - Open the CFP for a month, by mid November we might have enough submissions to kick off the web series.
+        - If we are publicizing at PyData NYC, then we should sync the CFP/deadline with the conference
+        - First event might be end of November.
+    - Suggestions
+        - Think of bigger PyMC events for the future (In-person or hybrid)
+    
+- Discuss on how to get more people involved in PyMC after GSoC or have more recurring contributors.
+    - Invite them for sprints/working sessions?
+    - Get other activities happening outside of GSoC and involving them in those activities.
+    
+- Posting meeting minutes
+    - Can we share it on Discourse?
+    - Also discussed the possibility of having an "admin" repo for this sort of thing
+
+- Next PyMC Community Meeting:  2022-Oct-28
+
 # 2022, August 26
 
 ## PyMCon
