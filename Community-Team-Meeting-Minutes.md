@@ -1,3 +1,78 @@
+# October 28, 2022
+
+Last Month’s Meeting Minutes
+[September 30, 2022](https://github.com/pymc-devs/pymc.io/wiki/Community-Team-Meeting-Minutes#september-30-2022)
+
+Attendees
+Christian, Beryl, Reshama, Fernando, Purna
+
+Notes Taken By
+Beryl
+
+
+## Agenda
+- PyMCon (Ravin)
+- Office Hours (Christian)
+    - Need a volunteer and date for next office hours
+- PyData NYC 2022 conference
+    - Activities update
+- anything else?
+Minutes
+
+## PyMCon Update (Ravin)
+I wont make community meeting. For PyMCon the two things I have to say are
+
+1. We’re launching CFP November 2nd.
+2. [@christian](https://smartinference.slack.com/team/U02NSRB6MK6) It would be good to make a list of all the things we need to get done in those 4 weeks. Some items: setup a review repo, identify a reviewers team, do reviews etc. 
+    1. [pymc-devs/pymcon_2022#165](https://github.com/pymc-devs/pymcon_2022/issues/165) 
+
+Great work everyone, its awesome that we got this far, especially in an easy casual manner that didn’t burn anyone out!
+
+## PyMCon 
+
+- Website looks great and good to go:  http://pymcon.com/
+- Source:  https://github.com/pymc-devs/pymcon_2022_website
+    - Reshama: it says “website not secure”: opened an issue
+- To do for PyMCon
+    - Reveal for Call of Submission on November 2, 2022 for 4 weeks.
+    - Recruit reviewers for the submissions. (If there are many good submissions, those that don’t get accepted can be reserved for next time)
+    - Have issues for each submission and assign reviewers to the issues.
+    - How many reviewers? (Needs to be discussed)
+        - Suggestion (Christian): Not current organizers, get a list of interested people and then pick them depending on the work load.
+- Marketing
+    -  A lot of work and preparation needed: https://github.com/pymc-devs/pymcon_2022/blob/main/docs/marketing-to-do.md
+    - Review text on these designs: https://github.com/pymc-devs/pymcon_2022/issues/55
+    - Suggest channels, frequency and appropriate message that will help get people interested.
+    - Fernando: Share to slack channels of different communities that might be interested.
+        - ArviZ (Gitter); Aesara (?Matrix, Remy); Stan (Discourse)
+        - Christian will inquire about cross posting with other folks(on slack) just to ensure the other communities will be okay with it.
+    - Fernando: Create a schedule for marketing.
+    - Create different templates for the events.
+
+## October Office Hours: recap
+
+- Tomas presented
+- 8-10 people attended
+- Nov office hours: ? week of Nov 14
+
+## [PyData NYC 2022 Conference](https://pydata.org/nyc2022/) Nov 9-11, 2022
+
+- Sprint day: Nov 8, 2022
+- CL: available to go and run sprint
+
+## Homework
+
+    - Christian: speak with Ravin about review mechanics
+    - Fernando:  will finalize after receiving feedback from people = > Review text on these designs: https://github.com/pymc-devs/pymcon_2022/issues/55
+    - Make list of channels where PyMCon can be shared
+    - PyMC Project Mtg (Nov 4, 2022): good time to ask folks there for help with PyMCon
+    - Fernando: will create a timeline doc (Example: [timeline doc](https://blog.dataumbrella.org/planning-timelines))
+    
+
+## Next Community Meeting
+Friday, November 25, 2022
+
+
 # September 30, 2022
 
 ## Agenda
