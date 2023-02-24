@@ -1,3 +1,146 @@
+# Friday, Feb 24, 2023
+
+## Attendees
+Christian, Rob, Ravin, Reshema
+
+## Notes Taken By
+Christian
+
+
+## Agenda
+- PyMCon 
+- Office hours
+- Sprints
+
+
+## Minutes
+
+### PyMCon
+
+- Things seem to be on track
+- Bill is up next. Event is an async (GP background post), sync (talk), async (office hours) sandwich
+- Explore the possibility of a GP-centric office hours, inviting Danh and/or Chris F.
+- Sandra is after that. Interview and some detail to be finished off, but is solid.
+- Sponsors are being pursued. Reshama has contact with several, NumFocus is reaching out to a couple more.
+- March 12 as the "deadline" for next CFP cycle
+    - This will require a bit of a marketing push
+    - This will allow us to review and possibly announce next cycle during the last event of the current cycle
+    - We should be framing the CFP (e.g., at the beginning of near-future events) as "the deadline is approaching"
+- Figure out how to reach out to previous submitters to make sure they are still interested
+
+### Other things
+- Community sprint is happening on March 30, 2023
+  - Latin America/Spanish-speaking focus
+  - Translations are ongoing
+- Christian may stream some v3/v4->v5 notebook updating
+
+## Homework
+- Not too much
+
+----------
+
+# Friday, January 27, 2023
+
+## Attendees
+Christian, Ravin, Reshama, Fernando 
+
+## Notes Taken By
+
+## Agenda
+- PyMCon 
+    - Scheduling
+- [Reshama] Data Umbrella PyMC Study Group (Th, Feb 2, 2023)
+- [Reshama] Data Umbrella PyMC Community Sprint
+
+
+## Minutes
+
+## PyMCon
+
+- mentors need to enter sub-events/dates in event development doc
+- mentors should take over ownership of the event cards/panels on the website
+- website cards: where do they link? meetup or discourse?
+    - maybe point to meetup “before” event and discourse “after”?
+    - discourse is more archival than meetup
+- meetup also assumes that events occurs at a particular date and time
+- decision: discourse is the “hub”. web cards link to discourse post. meetup can be used for synchronous sub-events (e.g., live Q&A). if there are multiple synchronous sub-events, we can create multiple meetup events (1 per)
+- 
+    
+
+## PyMC 5.0 Release
+
+- 
+
+## Homework
+
+- [Reshama] Figure out date for community sprint for Latin America
+- [Christian] Post new office hours
+- [All] Increased contributors traffic due to GSOC 2023:  Need to recruit team members to review PRs by new contributors
+- [Ravin or Christian] add some discourse/meetup instructions to mentor playbook
+- [Fernando] market Dante’s event
+- [GSOC 2023]
+
+## Next Community Meeting
+Friday, February 24, 2023
+
+
+----------
+
+# Friday, December 30, 2022
+
+## Last Month’s Meeting Minutes
+
+
+## Attendees
+Ravin, Christian, Guilherme, Christian L, Reshama
+
+## Notes Taken By
+Rowan
+
+
+## Agenda
+- PyMCon 
+    - Scheduling
+- PyMC 5.0 Release
+
+
+## Minutes
+
+### PyMCon
+
+- Scheduling: Around the 5th and 19th of each month
+    - At least 1 confirmed
+- Event docs - to be filled out
+    - January 13th - Touch base with early mentors to run through playbook? 
+    - Start filling out as soon as possible!
+- Interviews look great!
+- Marketing and implementation of events
+    - Market rolling CFP throughout event
+    - *Avoid having to re-market CFP, continue the inertia*
+- Next CFP planning…
+- Sponsorship - on hold until 1/2023
+    
+
+### PyMC 5.0 Release
+
+- Continue to remind people to use 5.0!
+- Watch out for community questions
+    - installation issues?
+    - Best link: https://www.pymc.io/projects/docs/en/latest/installation.html
+- Monthly hackathons - maybe restart on a less frequent basis?
+    - People may be interested in contributing to PyTensor
+- Notebooks are all still using 4.0 - eventually will need to be updated
+- Hackathons for first time contributors - highlight beginner friendly issues
+
+## Homework
+
+- 
+
+## Next Community Meeting
+Friday, January 27, 2023
+
+
+
 # October 28, 2022
 
 Last Month’s Meeting Minutes
@@ -61,17 +204,17 @@ Great work everyone, its awesome that we got this far, especially in an easy cas
 - CL: available to go and run sprint
 
 ## Homework
-
-    - Christian: speak with Ravin about review mechanics
-    - Fernando:  will finalize after receiving feedback from people = > Review text on these designs: https://github.com/pymc-devs/pymcon_2022/issues/55
-    - Make list of channels where PyMCon can be shared
-    - PyMC Project Mtg (Nov 4, 2022): good time to ask folks there for help with PyMCon
-    - Fernando: will create a timeline doc (Example: [timeline doc](https://blog.dataumbrella.org/planning-timelines))
+  - Christian: speak with Ravin about review mechanics
+  - Fernando:  will finalize after receiving feedback from people = > Review text on these designs: https://github.com/pymc-devs/pymcon_2022/issues/55
+  - Make list of channels where PyMCon can be shared
+  - PyMC Project Mtg (Nov 4, 2022): good time to ask folks there for help with PyMCon
+  - Fernando: will create a timeline doc (Example: [timeline doc](https://blog.dataumbrella.org/planning-timelines))
     
 
 ## Next Community Meeting
 Friday, November 25, 2022
 
+-------
 
 # September 30, 2022
 
@@ -129,6 +272,9 @@ Friday, November 25, 2022
 
 - Next PyMC Community Meeting:  2022-Oct-28
 
+
+-------
+
 # 2022, August 26
 
 ## PyMCon
@@ -173,6 +319,9 @@ Friday, November 25, 2022
 - Get Tomi to schedule bambi-specific office hours
 
 
+
+-------
+
 # 2022, July 29
 
 ## Agenda
@@ -197,6 +346,9 @@ Friday, November 25, 2022
 - does every reviewer review every submission?  we need at least decent coverage and “workload” per reviewer may depend on # of submissions/reviewers
 
 
+-------
+
+
 
 # 2022, June 24
 
@@ -208,6 +360,9 @@ Friday, November 25, 2022
   - content: office hours process, video timestamps, other PyMC events
   - There is tension between private (office hours how-to includes PyMC account info) and public access (e.g., github)
   - https://medevel.com/15-best-free-and-open-source-trello-alternatives-for-busnisses-in-2021/
+
+
+-------
 
 # 2022, April 29
 
@@ -262,6 +417,9 @@ Friday, November 25, 2022
     - rolling/no-deadline is more flexible and may be less intimidating
 
 
+-------
+
+
 
 # 2022 March 25
 
@@ -305,6 +463,9 @@ Friday, November 25, 2022
     - bring up at general meeting
 - Anything else going on to be aware of?
 - PyMCon 2022 https://docs.google.com/document/d/19jWCd4OmwTksdIuLP7K6RWSCLepPQcdj4SB5cWfIASM/edit#
+
+
+-------
 
 
 # 2022 February 4
@@ -351,6 +512,9 @@ Friday, November 25, 2022
 - Leftovers from last meeting
   - Initiate asynchronous discussion about 1 vs. 2 communities
   - Start a document about improving discourse management (Ravin)
+
+
+-------
 
 # 2022 January 6
 
