@@ -1,10 +1,7 @@
-# Friday, Feb 24, 2023
-
-## Date
-Friday, March 31, 2023
+# Friday, March 31, 2023
 
 ## Attendees
-Christian, Ravin, Fernando
+Christian, Ravin, Fernando, Reshama
 
 ## Notes Taken By
 Christian
