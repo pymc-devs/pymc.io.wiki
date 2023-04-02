@@ -1,5 +1,41 @@
 # Friday, Feb 24, 2023
 
+## Date
+Friday, March 31, 2023
+
+## Attendees
+Christian, Ravin, Fernando
+
+## Notes Taken By
+Christian
+
+## Agenda
+- Finishing off cycle 1
+- PyMCon cycle 1 debrief/planning for cycle 2 
+
+
+## Minutes
+- Need to move Hyosub’s event. Ravin will contact him. Apologize about scheduling and communication. Move ~1 month into future. Basically add him to cycle 2.
+    - Change date on website
+- Post-mortem & Changes for the future
+    - More time between events (~2 weeks)
+    - Who is doing what and when?
+    - Do we want to use the marketing checklist?
+    - Who has primary responsibility for event-related actions? Mentor or e.g., marketing team, etc.
+    - Maybe have a “global” calendar of event-related actions (meetup event created, discourse post created, tweet, post youtube videos, etc.)
+    - Stricter timing on individual events (when sync and async sub-events can happen)
+    - Figure out “backup” mentor plan(s)
+    - Figure out a single location to place all web series information. Right now information is distributed across google drive, github, etc.
+    - Decision: move everything to github (we’ll figure out how to do things on GH later)
+    - Push CFP harder
+    - There should be 3 roles: speakers, mentors (not self-mentors), the organizers
+- Cycle 2
+    - Hyosub actions (see above)
+    - Need to finish reviews
+    - Need mentors
+
+# Friday, Feb 24, 2023
+
 ## Attendees
 Christian, Rob, Ravin, Reshema
 
