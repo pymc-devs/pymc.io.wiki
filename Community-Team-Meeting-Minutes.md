@@ -1,3 +1,32 @@
+# Friday, April 28, 2023
+
+## Attendees
+Christian, Thomas, Reshama, Ravin
+
+## Notes Taken By
+Christian
+
+
+## Agenda
+- Started/ing PyMCon cycle 2
+- In-person?
+- Office hours
+
+
+## Minutes
+- Limiting factors on PyMCon? Mentors, marketing, planning, scheduling, etc.?
+- Solutions to some difficulties from cycle 1 were discussed and planned moving forward
+- The issue is how to motivate “organizers” (e.g., people doing the marketing, etc.)
+- What is the ultimate goal if we change the organizational structure?
+    - Efficiency, marketing reach, scheduling 
+- Things fell through the cracks in cycle 1 (e.g., getting sponsor logos on website)
+- Ultimately, who has responsibility for the various things (social media, event cards, uploading recordings/videos, discourse posts)
+- Sponsor update: ODSC has been invoiced. Other company is “working on it”. A third company is in the works. Reach out to Benevity-company employees
+- Community donations? Crowd-sourcing.  Put their photo on the website, etc. OpenCollective can be used to do this.
+- Planning of next PyMCon event is in progress. May happen mid-May, maybe June.
+- Need to advertise CFP
+
+
 # Friday, March 31, 2023
 
 ## Attendees
