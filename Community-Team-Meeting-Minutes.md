@@ -1,3 +1,34 @@
+# Friday, OCt. 27, 2023
+
+## Attendees
+Christian, Thomas, Jesse, Robert
+
+## Notes Taken By
+Christian
+
+
+## Agenda
+- Office hours
+- Documentation
+
+
+## Minutes
+- is there a better organization of notebook gallery?
+- bayesian workflow content (maybe not a notebook?)
+- maybe a "best practices" guide/notebook
+  - best practices wrt Bayesian modeling
+  - best practices wrt to PyMC usage
+- port Stan guide to PyMC? It is permissibly licensed 
+- "penalty box" for not-up-to-date notebooks?
+- callout box at the top of out-of-date notebooks?
+  - could we automate this via GH actions?
+  - maybe callout can be a call to action for contributions to update
+- docathon (currently on calendar for Nov. 17)
+- vignettes in the API docs
+- coords/dims undocumented in `pm.Model()` (!!)
+- can we link directly to the vingettes in the API documentation? This would allow us to point users directly to the vignettes (many API doc pages are long and the vignettes are all the way at the bottom)
+
+
 # Friday, April 28, 2023
 
 ## Attendees
