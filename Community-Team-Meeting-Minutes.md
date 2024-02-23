@@ -1,4 +1,39 @@
-# Friday, OCt. 27, 2023
+# Friday, Feb. 23, 2024
+
+## Attendees
+Christian, Jesse
+
+## Notes Taken By
+Christian
+
+
+## Agenda
+- Documentation
+
+## Minutes
+- byte-sized (decision tree ala sklearn)
+- FAQs (e.g., https://users.aalto.fi/~ave/CV-FAQ.html)
+- long-form on-ramps/bootcamps. These would be "front to back" exercises illustrating workflow and decisions needed along the way, etc.
+  - radon for hierarchical regression
+  - count data beta-binomial, Poisson, negative binomial
+  - one for survival analysis
+  - one for GPs
+  - one for mixture models
+  - one for statespace
+  - one for scan/timeseries
+  - one for BARTs?
+- What about videos?
+- Coursera-like?
+- What about little things like Ricardo' automatic logp puzzles?
+- hierarchical modeling challenges
+  - then use dims
+  - then add a mvnormal
+  - we could use use graph inspection to see if you did it correctly
+- like homework, but semi interactive, scaffolded, etc.
+
+
+
+# Friday, Oct. 27, 2023
 
 ## Attendees
 Christian, Thomas, Jesse, Robert
